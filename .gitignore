@@ -1,0 +1,23 @@
+.DS_Store
+**/.DS_Store
+~$*
+*.tmp
+*.log
+
+# Raw/project data is excluded from the public portfolio repository.
+*.xlsx
+*.xls
+*.csv
+*.zip
+!samples/*.csv
+
+# Local credentials and notebook/runtime cache
+.env
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local working notebooks with raw preprocessing context
+전처리_최종.ipynb
+전처리_최종_은재.ipynb
